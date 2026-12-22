@@ -1,0 +1,184 @@
+@import "tailwindcss";
+
+@layer base {
+  html, body, #root {
+    height: 100%;
+    font-family: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, sans-serif;
+    background-color: #F6F7F9;
+    color: #111827;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+}
+
+/* Hide scrollbars on horizontal filter pill rows */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/*
+ * Clean Light Studio adapter for all 18 existing product module ControlsComponents.
+ * Keeps every 3D module completely untouched while rendering their controls natively
+ * on the crisp white (#FFFFFF) Studio panel with high-contrast typography & terracotta accents.
+ */
+.studio-light-panel {
+  color: #111827;
+}
+
+.studio-light-panel input[type="text"],
+.studio-light-panel input[type="number"],
+.studio-light-panel input[type="search"],
+.studio-light-panel textarea,
+.studio-light-panel select {
+  background-color: #FFFFFF !important;
+  color: #111827 !important;
+  border-color: #D1D5DB !important;
+}
+
+.studio-light-panel input[type="text"]::placeholder,
+.studio-light-panel input[type="search"]::placeholder,
+.studio-light-panel textarea::placeholder {
+  color: #9CA3AF !important;
+}
+
+.studio-light-panel input[type="text"]:focus,
+.studio-light-panel input[type="number"]:focus,
+.studio-light-panel textarea:focus,
+.studio-light-panel select:focus {
+  border-color: #D95D39 !important;
+  box-shadow: 0 0 0 2px rgba(217, 93, 57, 0.18) !important;
+  outline: none !important;
+}
+
+.studio-light-panel input[type="range"] {
+  accent-color: #D95D39;
+}
+
+.studio-light-panel input[type="checkbox"] {
+  accent-color: #D95D39;
+}
+
+/* Surface overrides */
+.studio-light-panel .bg-slate-950,
+.studio-light-panel .bg-slate-950\/50,
+.studio-light-panel .bg-slate-950\/60,
+.studio-light-panel .bg-slate-950\/70,
+.studio-light-panel .bg-slate-950\/80 {
+  background-color: #F6F7F9 !important;
+}
+
+.studio-light-panel .bg-slate-900,
+.studio-light-panel .bg-slate-900\/50,
+.studio-light-panel .bg-slate-900\/60,
+.studio-light-panel .bg-slate-900\/70,
+.studio-light-panel .bg-slate-900\/80,
+.studio-light-panel .bg-slate-900\/90 {
+  background-color: #F9FAFB !important;
+}
+
+.studio-light-panel .bg-slate-800,
+.studio-light-panel .bg-slate-800\/50,
+.studio-light-panel .bg-slate-800\/60,
+.studio-light-panel .bg-slate-800\/70,
+.studio-light-panel .bg-slate-800\/80 {
+  background-color: #F3F4F6 !important;
+}
+
+.studio-light-panel .hover\:bg-slate-800:hover,
+.studio-light-panel .hover\:bg-slate-700:hover {
+  background-color: #E5E7EB !important;
+}
+
+/* Borders */
+.studio-light-panel .border-slate-800,
+.studio-light-panel .border-slate-800\/80,
+.studio-light-panel .border-slate-700,
+.studio-light-panel .border-slate-700\/80 {
+  border-color: #E5E7EB !important;
+}
+
+.studio-light-panel .hover\:border-slate-500:hover,
+.studio-light-panel .hover\:border-slate-600:hover,
+.studio-light-panel .hover\:border-slate-700:hover {
+  border-color: #9CA3AF !important;
+}
+
+/* Text colors */
+.studio-light-panel .text-white {
+  color: #111827 !important;
+}
+
+.studio-light-panel .text-slate-100,
+.studio-light-panel .text-slate-200 {
+  color: #1F2937 !important;
+}
+
+.studio-light-panel .text-slate-300 {
+  color: #374151 !important;
+}
+
+.studio-light-panel .text-slate-400,
+.studio-light-panel .text-slate-500 {
+  color: #6B7280 !important;
+}
+
+/* Active accent pills (amber -> warm terracotta on light studio) */
+.studio-light-panel .bg-amber-500\/10,
+.studio-light-panel .bg-amber-500\/15,
+.studio-light-panel .bg-amber-500\/20 {
+  background-color: #FFF4F0 !important;
+}
+
+.studio-light-panel .border-amber-500,
+.studio-light-panel .border-amber-500\/60,
+.studio-light-panel .border-amber-400 {
+  border-color: #D95D39 !important;
+}
+
+.studio-light-panel .text-amber-300,
+.studio-light-panel .text-amber-400,
+.studio-light-panel .text-amber-200 {
+  color: #C24124 !important;
+}
+
+.studio-light-panel .bg-amber-500 {
+  background-color: #D95D39 !important;
+  color: #FFFFFF !important;
+}
+
+.studio-light-panel .bg-amber-500.text-slate-950,
+.studio-light-panel .bg-amber-500 .text-slate-950 {
+  color: #FFFFFF !important;
+}
+
+.studio-light-panel .text-emerald-400,
+.studio-light-panel .text-emerald-300 {
+  color: #047857 !important;
+}
+
+.studio-light-panel .bg-emerald-500\/10,
+.studio-light-panel .bg-emerald-500\/15,
+.studio-light-panel .bg-emerald-500\/20 {
+  background-color: #ECFDF5 !important;
+}
+
+.studio-light-panel .border-emerald-500\/40,
+.studio-light-panel .border-emerald-500\/50 {
+  border-color: #6EE7B7 !important;
+}
+
+.studio-light-panel .text-sky-300,
+.studio-light-panel .text-sky-400 {
+  color: #0369A1 !important;
+}
+
+.studio-light-panel .text-red-300,
+.studio-light-panel .text-red-400 {
+  color: #B91C1C !important;
+}
